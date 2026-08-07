@@ -1,22 +1,8 @@
-# VMware to Cloud Migration
+# VMware → Cloud (хаб)
 
-**Мови:** [English](README.md) · [Українська](README.uk.md)
+Повні плейбуки:
 
-> Практичний матеріал від [Boryslav Deputat](https://github.com/boryslavdeputat) - Cloud / SRE / Platform.
-> Сайти: [Portfolio](https://boryslavdeputat.com/) · [ClawDBot / KLAV (UA AI)](https://clawdbot.llc/) · [Walk ATX Pet](https://walkatxpet.com/) · [DepuTater](https://deputater.com/)
+- [VMware → AWS](https://github.com/boryslavdeputat/vmware-to-aws-migration-playbook)
+- [VMware → Azure](https://github.com/boryslavdeputat/vmware-to-azure-migration-playbook)
 
-Міграція VMware -> cloud.
-
-## Відмова від відповідальності
-
-Освітній і практичний матеріал. Перевіряйте під ваші compliance, cost і SLO перед production.
-
-## Контакти
-
-- Portfolio: https://boryslavdeputat.com/
-- ClawDBot / KLAV (UA AI): https://clawdbot.llc/
-- Email: info@boryslavdeputat.com
-
-## Ліцензія
-
-MIT - див. [LICENSE](LICENSE).
+Автор: Boryslav Deputat · https://boryslavdeputat.com/

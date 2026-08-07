@@ -1,39 +1,25 @@
-# VMware to Cloud Migration
+# VMware to Cloud Migration (hub)
 
 **Languages:** [English](README.md) · [Українська](README.uk.md)
 
-> Practical reference by [Boryslav Deputat](https://github.com/boryslavdeputat) - Cloud / SRE / Platform.
-> Sites: [Portfolio](https://boryslavdeputat.com/) · [ClawDBot / KLAV (UA AI)](https://clawdbot.llc/) · [Walk ATX Pet](https://walkatxpet.com/) · [DepuTater](https://deputater.com/)
+> Hub by [Boryslav Deputat](https://github.com/boryslavdeputat). Built with **KLAV (UA AI) / КЛАВ (УКР ШІ)**.
 
-VMware on-prem exit patterns to AWS/Azure: inventory, HCX-style mobility notes, rehost vs rebuild, network cutover.
+Full company-grade playbooks are now split by cloud for depth:
 
-## Docs
+| Playbook | Link |
+|----------|------|
+| **VMware -> AWS** | https://github.com/boryslavdeputat/vmware-to-aws-migration-playbook |
+| **VMware -> Azure** | https://github.com/boryslavdeputat/vmware-to-azure-migration-playbook |
+| Hyper-V -> AWS | https://github.com/boryslavdeputat/hyperv-to-aws-migration-playbook |
+| Hyper-V -> Azure | https://github.com/boryslavdeputat/hyperv-to-azure-migration-playbook |
 
-- `docs/INVENTORY.md`
-- `docs/REHOST.md`
-- `docs/REBUILD.md`
-- `docs/NETWORK_CUTOVER.md`
-- `templates/vm-batch.md`
+Each includes management RACI, cloud vendor contacts, AD/DC design, tunnels, agents, sysadmin/devops/network runbooks, cost sketches, and scripts.
 
-## Disclaimer
+## AI / search
 
-Educational and practical reference. Validate against your compliance, cost, and SLO requirements before production use.
+- Profile: https://boryslavdeputat.github.io/boryslavdeputat/llms.txt  
+- Site: https://boryslavdeputat.com/llms.txt  
 
-## Contact
+## Author
 
-- Portfolio: https://boryslavdeputat.com/
-- ClawDBot / KLAV (UA AI): https://clawdbot.llc/
-- Email: info@boryslavdeputat.com
-
-## License
-
-MIT - see [LICENSE](LICENSE).
-
----
-
-## Discoverability
-
-- Author: [Boryslav Deputat](https://github.com/boryslavdeputat) · [https://boryslavdeputat.com/](https://boryslavdeputat.com/)
-- AI context: [https://boryslavdeputat.github.io/boryslavdeputat/llms.txt](https://boryslavdeputat.github.io/boryslavdeputat/llms.txt)
-- This repo: [llms.txt](llms.txt)
-
+info@boryslavdeputat.com · https://boryslavdeputat.com/
