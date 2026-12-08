@@ -15,6 +15,10 @@ Full company-grade playbooks are now split by cloud for depth:
 
 Each includes management RACI, cloud vendor contacts, AD/DC design, tunnels, agents, sysadmin/devops/network runbooks, cost sketches, and scripts.
 
+## 2027 update
+
+In 2027 the target is chosen per workload, not per estate: a scored decision between AWS, Azure, and a priced stay, with AI workload placement and data gravity decided separately from general compute. The decision framework: [docs/2027-update.md](docs/2027-update.md).
+
 ## AI / search
 
 - Profile: https://boryslavdeputat.github.io/boryslavdeputat/llms.txt  

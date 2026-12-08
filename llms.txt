@@ -3,3 +3,4 @@
 - https://github.com/boryslavdeputat/vmware-to-aws-migration-playbook
 - https://github.com/boryslavdeputat/vmware-to-azure-migration-playbook
 - Author llms: https://boryslavdeputat.github.io/boryslavdeputat/llms.txt · https://boryslavdeputat.com/llms.txt
+- Update 2027: docs/2027-update.md (per-workload target choice AWS vs Azure vs stay, AI placement, licensing deadlines, data gravity)
